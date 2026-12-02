@@ -3,135 +3,1366 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="I work on nonlinear partial differential equations and geometric analysis, with a focus on quantitative stability, harmonic maps, and blow-up in curvature equations.">
-<title>Bin Deng | Geometric Analysis and PDE</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<style>
-:root{color-scheme:light;--bg:#f5f7f5;--paper:#fff;--ink:#142c2d;--muted:#455e60;--accent:#17645d;--border:#cddbd6;--deep:#102d32;--soft:#e0eeea;--max:1080px}
-*,*:before,*:after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:16px;line-height:1.6}
-a{color:var(--accent);text-underline-offset:.18em}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:2px solid #248078;outline-offset:5px;border-radius:2px}
-.wrap{width:min(var(--max),calc(100% - 3rem));margin-inline:auto}
-.top{background:var(--paper);border-bottom:1px solid var(--border)}
-.top .wrap{display:flex;align-items:center;gap:1.25rem;min-height:4.05rem}
-.brand{font-weight:770;margin-right:auto;color:var(--ink);text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
-.nav a{font-size:.9rem;color:var(--muted);text-decoration:none;font-weight:640}
-.nav a:hover,.brand:hover{text-decoration:underline}
-.language{font-size:.9rem;font-weight:690;white-space:nowrap;text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:.22rem .62rem}
-.skip{position:absolute;top:.5rem;left:.5rem;background:white;padding:.5rem;transform:translateY(-160%);z-index:10}
-.skip:focus{transform:none}
-.hero{background:var(--deep);color:#edf9f5}
-.hero .wrap{min-height:430px;display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:3.1rem;padding-block:3.55rem}
-.kicker{margin:0 0 1rem;color:#a6d7c9;font-size:.89rem;font-weight:700;letter-spacing:.095em;text-transform:uppercase}
-h1,h2,h3,p{margin-top:0}
-h1{font-family:Georgia,"Times New Roman","Songti SC",SimSun,serif;font-size:clamp(3.65rem,8vw,6.15rem);font-weight:500;line-height:1.02;letter-spacing:-.07em;margin-bottom:.8rem}
-:lang(zh)>body h1{letter-spacing:.015em}
-.hero-alt{font-size:1.35rem;font-weight:400;color:#a6d7c9;letter-spacing:.015em;display:inline-block;margin-left:.45rem;vertical-align:middle}
-.affiliation{color:#d0e7e1;font-weight:625;margin-bottom:1rem}
-.intro{max-width:38rem;color:#e1f1ed;margin-bottom:1.5rem}
-.actions{display:flex;flex-wrap:wrap;gap:.65rem}
-.button{display:inline-block;text-decoration:none;font-size:.91rem;font-weight:700;padding:.52rem .85rem;border-radius:5px;background:#aadecb;color:#113833;border:1px solid #aadecb}
-.button:hover{text-decoration:underline}
-.button.outline{color:#e4f2ef;background:transparent;border-color:#6b9790}
-.hero-art{width:100%;height:auto;max-width:385px;justify-self:end;display:block}
-.section{padding-block:3.05rem;border-bottom:1px solid var(--border);scroll-margin:1rem}
-.section:last-child{border-bottom:0}
-.section h2{font-family:Georgia,"Times New Roman","Songti SC",SimSun,serif;letter-spacing:-.035em;font-weight:600;font-size:clamp(1.7rem,4vw,2.42rem);line-height:1.18;margin-bottom:1.25rem}
-:lang(zh)>body .section h2{letter-spacing:0}
-.themes{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 2.3rem}
-.theme{border-top:2px solid #91b6aa;padding-top:.8rem}
-.theme h3,.column h3{font-size:1.07rem;color:var(--ink);margin-bottom:.36rem;line-height:1.4}
-.theme p,.small{margin-bottom:0;color:var(--muted)}
-.pub-group{margin:1.55rem 0 .6rem;color:var(--accent);font-size:1rem}
-.paper{display:grid;grid-template-columns:4.75rem minmax(0,1fr) max-content;gap:.7rem 1rem;align-items:start;padding:.85rem 0;border-top:1px solid var(--border)}
-.paper h4{font-size:1.02rem;font-weight:680;line-height:1.37;margin:0 0 .3rem}
-.paper p{font-size:.92rem;margin:0;color:var(--muted)}
-.year{font-size:.9rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
-.tag{font-size:.86rem;font-weight:680;white-space:nowrap;align-self:center}
-.more summary{cursor:pointer;color:var(--accent);font-weight:680}
-.more{border-top:1px solid var(--border);padding-top:.7rem}
-.more[open] summary{margin-bottom:.65rem}
-.timeline{list-style:none;margin:0;padding:0}
-.timeline li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.55rem 1rem;padding:.72rem 0;border-top:1px solid var(--border)}
-.timeline p{margin:0;color:var(--muted)}
-.timeline .talk-title{color:var(--ink);font-weight:670}
-.role{font-weight:680}
-.recognition{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2rem;margin:1.65rem 0 0;padding:1.25rem 0 0;border-top:1px solid var(--border)}
-.recognition p{margin:0}
-.contact{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem}
-.footer{background:#e9f0ed;border-top:1px solid var(--border);font-size:.9rem;color:var(--muted);padding-block:1.3rem}
-.footrow{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;justify-content:space-between}
-@media(max-width:760px){
- .wrap{width:calc(100% - 2rem)}
- .top .wrap{flex-wrap:wrap;gap:.45rem .9rem;padding-block:.55rem}
- .nav{order:3;flex-basis:100%;gap:.6rem 1rem}
- .hero .wrap{grid-template-columns:1fr;min-height:auto;gap:.75rem;padding-block:2.6rem 1.3rem}
- .hero-art{width:min(240px,65%);justify-self:center}
- .section{padding-block:2.1rem}
- .themes{gap:1.2rem}
- .paper{grid-template-columns:3.2rem minmax(0,1fr);gap:.26rem .55rem}
- .paper .tag{grid-column:2;justify-self:start}
- .timeline li{grid-template-columns:1fr;gap:.17rem}
+<meta name="description" content="I am Bin Deng. I work on nonlinear PDEs and geometric analysis, with an emphasis on quantitative stability in critical equations and geometric variational problems, harmonic and half-harmonic maps, and regularity and blow-up in curvature and nonlocal equations.">
+<title>Bin Deng | PDE and Geometric Analysis</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="alternate" hreflang="zh-CN" href="./zh.html">
+<style>:root {
+  --ivory: #f3efe4;
+  --paper: #fbf8f1;
+  --paper-deep: #e9e3d5;
+  --navy: #142735;
+  --navy-soft: #40515b;
+  --teal: #2f716b;
+  --teal-dark: #245853;
+  --line: rgba(20, 39, 53, 0.17);
+  --line-strong: rgba(20, 39, 53, 0.32);
+  --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", STSong,
+    "Times New Roman", serif;
+  --sans: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
 }
-@media(max-width:425px){.themes,.recognition{grid-template-columns:1fr}.hero-alt{font-size:1.13rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.top,.actions,.hero-art,.footer,.skip{display:none}.hero{background:white;color:black}.hero .wrap{display:block;min-height:0;padding-block:1rem}.hero p,.hero-alt{color:black}.wrap{width:100%}.section{padding-block:1rem}.paper,.timeline li,.theme{break-inside:avoid}.section h2{break-after:avoid}}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 86px;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--navy);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+summary,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(47, 113, 107, 0.2);
+}
+
+.skip-link {
+  position: fixed;
+  left: 18px;
+  top: -56px;
+  z-index: 100;
+  padding: 10px 14px;
+  background: var(--navy);
+  color: white;
+  transition: top 180ms ease;
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(24px, 5vw, 76px);
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--ivory) 91%, transparent);
+  backdrop-filter: blur(18px);
+}
+
+.identity {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.identity-cn {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.identity-en {
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-style: italic;
+  letter-spacing: 0.06em;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(22px, 3vw, 45px);
+  color: var(--navy-soft);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.desktop-nav a {
+  position: relative;
+  padding: 28px 0 25px;
+}
+
+.desktop-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  left: 0;
+  height: 1px;
+  background: var(--teal);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 180ms ease;
+}
+
+.desktop-nav a:hover::after,
+.desktop-nav a:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.mobile-nav {
+  display: none;
+  position: relative;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: min(810px, calc(100vh - 76px));
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, var(--ivory) 0%, var(--ivory) 43%, transparent 70%),
+    linear-gradient(180deg, transparent 74%, var(--ivory) 100%);
+  content: "";
+}
+
+.hero-art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -3;
+  width: min(79vw, 1180px);
+  background: url("./hero-geometry.webp") center right / cover no-repeat;
+  opacity: 0.92;
+}
+
+.hero-copy {
+  display: flex;
+  min-height: min(810px, calc(100vh - 76px));
+  width: min(1440px, 100%);
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 100px clamp(24px, 7vw, 108px) 88px;
+}
+
+.eyebrow {
+  display: flex;
+  width: min(635px, 100%);
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 34px;
+  color: var(--teal-dark);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.08em;
+}
+
+.eyebrow-line {
+  width: 44px;
+  height: 1px;
+  background: var(--teal);
+}
+
+.hero h1 {
+  max-width: 800px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(54px, 7.2vw, 108px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.hero-lead {
+  max-width: 650px;
+  margin: 38px 0 0;
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.6vw, 22px);
+  line-height: 1.85;
+}
+
+.hero-affiliation {
+  margin: 18px 0 0;
+  color: var(--teal-dark);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 22px;
+  border: 1px solid var(--navy);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-primary {
+  background: var(--navy);
+  color: var(--paper);
+}
+
+.button-primary:hover {
+  background: var(--teal-dark);
+  border-color: var(--teal-dark);
+}
+
+.button-secondary {
+  background: rgba(251, 248, 241, 0.62);
+}
+
+.button-secondary:hover {
+  background: var(--paper);
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 34px;
+}
+
+.hero-tags span {
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(243, 239, 228, 0.66);
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.section {
+  display: grid;
+  width: min(1380px, calc(100% - clamp(48px, 10vw, 152px)));
+  grid-template-columns: 64px minmax(190px, 260px) minmax(0, 1fr);
+  column-gap: clamp(28px, 4vw, 76px);
+  margin: 0 auto;
+  padding: clamp(100px, 12vw, 172px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-index {
+  padding-top: 8px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.section-heading {
+  grid-column: 2;
+}
+
+.kicker {
+  margin: 0 0 16px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 54px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.18;
+}
+
+.about-copy {
+  grid-column: 3;
+  max-width: 790px;
+}
+
+.about-copy p {
+  margin: 26px 0 0;
+  color: var(--navy-soft);
+  line-height: 1.9;
+}
+
+.about-copy .large-copy {
+  margin-top: 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: clamp(25px, 3vw, 40px);
+  line-height: 1.55;
+}
+
+.about-facts {
+  display: grid;
+  grid-column: 3;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin: 68px 0 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.about-facts div {
+  min-height: 118px;
+  padding: 22px 24px 20px 0;
+  border-right: 1px solid var(--line);
+}
+
+.about-facts div + div {
+  padding-left: 24px;
+}
+
+.about-facts div:last-child {
+  border-right: 0;
+}
+
+.about-facts dt {
+  margin-bottom: 14px;
+  color: var(--teal);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.about-facts dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-facts a:hover,
+.contact-links a:hover,
+.paper-link a:hover,
+.preprint-card a:hover {
+  color: var(--teal);
+}
+
+.research-grid {
+  display: grid;
+  grid-column: 3;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line-strong);
+  border-left: 1px solid var(--line);
+}
+
+.research-card {
+  min-height: 310px;
+  padding: clamp(28px, 3.5vw, 48px);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(251, 248, 241, 0.36);
+  transition:
+    background 220ms ease,
+    transform 220ms ease;
+}
+
+.research-card:hover {
+  position: relative;
+  z-index: 1;
+  background: var(--paper);
+  transform: translateY(-4px);
+}
+
+.card-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.notation {
+  text-align: right;
+}
+
+.research-card h3 {
+  max-width: 360px;
+  margin: 58px 0 18px;
+  font-family: var(--serif);
+  font-size: clamp(23px, 2.3vw, 32px);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.research-card p {
+  max-width: 410px;
+  margin: 0;
+  color: var(--navy-soft);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.publications {
+  grid-template-rows: auto auto auto;
+}
+
+.publications-heading {
+  display: flex;
+  grid-column: 2 / 4;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.publications-heading > p {
+  max-width: 270px;
+  margin: 0 0 6px;
+  color: var(--navy-soft);
+  font-size: 12px;
+  text-align: right;
+}
+
+.preprint-card {
+  position: relative;
+  grid-column: 2 / 4;
+  margin-top: 62px;
+  padding: clamp(28px, 4vw, 52px);
+  overflow: hidden;
+  background: var(--teal-dark);
+  color: var(--paper);
+}
+
+.preprint-card::after {
+  position: absolute;
+  top: -130px;
+  right: -80px;
+  width: 330px;
+  height: 330px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 42px rgba(255, 255, 255, 0.035),
+    0 0 0 84px rgba(255, 255, 255, 0.025);
+  content: "";
+}
+
+.preprint-label {
+  margin: 0 0 28px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.preprint-card h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 880px;
+  margin: 0 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(25px, 3.4vw, 46px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.preprint-card > p:not(.preprint-label) {
+  margin: 0 0 30px;
+  color: rgba(251, 248, 241, 0.75);
+  font-family: var(--serif);
+  font-style: italic;
+}
+
+.preprint-card a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  padding-bottom: 5px;
+  font-size: 13px;
+}
+
+.preprint-card a:hover {
+  color: white;
+  border-color: white;
+}
+
+.publication-list {
+  grid-column: 2 / 4;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line-strong);
+}
+
+.publication-list li {
+  display: grid;
+  grid-template-columns: 50px 80px minmax(0, 1fr) 78px;
+  gap: 18px;
+  align-items: start;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.paper-number,
+.paper-year,
+.paper-link {
+  padding-top: 4px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.paper-copy h3 {
+  max-width: 880px;
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.paper-copy p {
+  margin: 4px 0 0;
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.paper-copy .paper-authors {
+  color: var(--teal-dark);
+  font-style: italic;
+}
+
+.paper-pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  color: var(--teal-dark);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.paper-pdf:hover {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.paper-link {
+  text-align: right;
+}
+
+.paper-link a {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.paper-link span {
+  color: var(--navy-soft);
+}
+
+.timeline {
+  position: relative;
+  grid-column: 3;
+  padding-left: 42px;
+}
+
+.timeline::before {
+  position: absolute;
+  top: 7px;
+  bottom: 0;
+  left: 6px;
+  width: 1px;
+  background: var(--line-strong);
+  content: "";
+}
+
+.timeline article {
+  position: relative;
+  min-height: 122px;
+  padding-bottom: 38px;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 5px;
+  left: -42px;
+  width: 13px;
+  height: 13px;
+  border: 3px solid var(--ivory);
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 0 1px var(--teal);
+}
+
+.timeline time {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.timeline h3 {
+  margin: 0 0 7px;
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.1vw, 29px);
+  font-weight: 500;
+}
+
+.timeline p {
+  margin: 0;
+  color: var(--navy-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.talk-list {
+  grid-column: 3;
+  border-top: 1px solid var(--line-strong);
+}
+
+.talk-card {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) 110px;
+  gap: clamp(20px, 3vw, 42px);
+  align-items: start;
+  padding: clamp(30px, 4vw, 48px) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.talk-card time,
+.talk-links a {
+  padding-top: 6px;
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.talk-card h3 {
+  max-width: 760px;
+  margin: 0 0 18px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 500;
+  line-height: 1.38;
+}
+
+.talk-card p {
+  margin: 5px 0 0;
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.talk-card .talk-event {
+  color: var(--teal-dark);
+  font-style: italic;
+}
+
+.talk-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.talk-links a {
+  display: inline-flex;
+  justify-content: flex-end;
+  gap: 7px;
+  text-align: right;
+}
+
+.talk-links a:hover {
+  color: var(--navy);
+}
+
+.recognition-grid {
+  display: grid;
+  grid-column: 3;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line-strong);
+}
+
+.recognition-grid > article {
+  padding: 32px 38px 6px 0;
+}
+
+.recognition-grid > article + article {
+  padding-left: 38px;
+  border-left: 1px solid var(--line);
+}
+
+.recognition-type {
+  margin: 0 0 40px;
+  color: var(--teal);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.recognition-item {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 18px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.recognition-item span {
+  color: var(--teal);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.recognition-item h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(18px, 1.8vw, 24px);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.recognition-item p {
+  margin: 9px 0 0;
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.service-panel {
+  grid-column: 3;
+  padding-top: 30px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.service-panel > p {
+  margin: 0 0 20px;
+  color: var(--navy-soft);
+  font-family: var(--serif);
+  font-size: 15px;
+}
+
+.service-panel ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 42px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-panel li {
+  position: relative;
+  padding: 18px 0 18px 22px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.service-panel li::before {
+  position: absolute;
+  top: 28px;
+  left: 2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--teal);
+  content: "";
+}
+
+.contact {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(100px, 13vw, 184px) clamp(24px, 10vw, 154px);
+  background: var(--navy);
+  color: var(--paper);
+}
+
+.contact .kicker {
+  color: #81aaa5;
+}
+
+.contact h2 {
+  max-width: 900px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(42px, 6vw, 88px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.18;
+}
+
+.contact-note {
+  max-width: 560px;
+  margin: 30px 0 0;
+  color: rgba(251, 248, 241, 0.64);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.contact-links {
+  display: grid;
+  max-width: 1040px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 68px;
+  border-top: 1px solid rgba(255, 255, 255, 0.26);
+}
+
+.contact-links a {
+  display: flex;
+  min-height: 125px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 28px 22px 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.17);
+  font-family: var(--serif);
+  font-size: 15px;
+}
+
+.contact-links a + a {
+  padding-left: 28px;
+}
+
+.contact-links a:last-child {
+  border-right: 0;
+}
+
+.contact-links a span {
+  color: #81aaa5;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.contact-orbit {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  right: -190px;
+  width: 620px;
+  height: 620px;
+  transform: translateY(-50%);
+}
+
+.contact-orbit span {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(129, 170, 165, 0.17);
+  border-radius: 50%;
+}
+
+.contact-orbit span:nth-child(2) {
+  inset: 90px;
+}
+
+.contact-orbit span:nth-child(3) {
+  inset: 180px;
+  background: rgba(47, 113, 107, 0.1);
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px clamp(24px, 5vw, 76px);
+  background: #0e1f2b;
+  color: rgba(251, 248, 241, 0.58);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a:hover {
+  color: var(--paper);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 5px;
+}
+
+@media (max-width: 1050px) {
+  .hero::before {
+    background:
+      linear-gradient(90deg, var(--ivory) 0%, var(--ivory) 48%, transparent 84%),
+      linear-gradient(180deg, transparent 68%, var(--ivory) 100%);
+  }
+
+  .hero-art {
+    right: -120px;
+    width: 94vw;
+    opacity: 0.72;
+  }
+
+  .section {
+    grid-template-columns: 42px minmax(160px, 210px) minmax(0, 1fr);
+    column-gap: 28px;
+  }
+
+  .about-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .about-facts div {
+    min-height: auto;
+    padding: 20px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .about-facts div + div {
+    padding-left: 0;
+  }
+
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-links a,
+  .contact-links a + a {
+    min-height: 96px;
+    padding: 19px 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.17);
+  }
+}
+
+@media (max-width: 900px) {
+  html {
+    scroll-padding-top: 68px;
+  }
+
+  .site-header {
+    min-height: 68px;
+    padding: 0 20px;
+  }
+
+  .identity-cn {
+    font-size: 20px;
+  }
+
+  .identity-en,
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+
+  .mobile-nav summary {
+    cursor: pointer;
+    color: var(--navy-soft);
+    font-size: 12px;
+    list-style: none;
+    letter-spacing: 0.08em;
+  }
+
+  .mobile-nav summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-nav[open] div {
+    position: absolute;
+    top: 28px;
+    right: -1px;
+    display: grid;
+    width: 150px;
+    padding: 10px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    box-shadow: 0 18px 45px rgba(20, 39, 53, 0.13);
+  }
+
+  .mobile-nav div a {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  .hero,
+  .hero-copy {
+    min-height: calc(100svh - 68px);
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(180deg, rgba(243, 239, 228, 0.56) 0%, var(--ivory) 78%),
+      linear-gradient(90deg, var(--ivory), transparent);
+  }
+
+  .hero-art {
+    top: -20px;
+    right: -170px;
+    bottom: auto;
+    width: 840px;
+    height: 610px;
+    opacity: 0.5;
+  }
+
+  .hero-copy {
+    justify-content: flex-end;
+    padding: 96px 22px 54px;
+  }
+
+  .eyebrow {
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    font-size: 10px;
+  }
+
+  .eyebrow-line {
+    width: 25px;
+  }
+
+  .hero h1 {
+    max-width: 560px;
+    font-size: clamp(48px, 15vw, 70px);
+    line-height: 1.08;
+  }
+
+  .hero-lead {
+    margin-top: 24px;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .hero-affiliation {
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .button {
+    min-height: 46px;
+    padding: 0 17px;
+  }
+
+  .hero-tags {
+    display: none;
+  }
+
+  .section {
+    display: block;
+    width: calc(100% - 44px);
+    padding: 88px 0;
+  }
+
+  .section-index {
+    display: inline-block;
+    margin-bottom: 18px;
+  }
+
+  .section-heading {
+    margin-bottom: 45px;
+  }
+
+  .about-copy .large-copy {
+    font-size: 25px;
+  }
+
+  .about-facts {
+    display: block;
+    margin-top: 45px;
+  }
+
+  .research-grid {
+    display: block;
+    border-left: 0;
+  }
+
+  .research-card {
+    min-height: auto;
+    padding: 28px 0 34px;
+    border-right: 0;
+    background: transparent;
+  }
+
+  .research-card:hover {
+    transform: none;
+  }
+
+  .research-card h3 {
+    margin-top: 35px;
+  }
+
+  .publications-heading {
+    display: block;
+    margin-bottom: 0;
+  }
+
+  .publications-heading > p {
+    margin-top: 22px;
+    text-align: left;
+  }
+
+  .preprint-card {
+    margin-top: 44px;
+    padding: 27px 24px;
+  }
+
+  .preprint-card::after {
+    opacity: 0.45;
+  }
+
+  .publication-list li {
+    grid-template-columns: 38px minmax(0, 1fr) 52px;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .paper-year {
+    display: none;
+  }
+
+  .paper-link {
+    font-size: 11px;
+  }
+
+  .paper-copy h3 {
+    font-size: 18px;
+  }
+
+  .timeline {
+    padding-left: 32px;
+  }
+
+  .timeline-dot {
+    left: -32px;
+  }
+
+  .talk-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 28px 0;
+  }
+
+  .talk-card h3 {
+    font-size: 21px;
+  }
+
+  .talk-links {
+    align-items: flex-start;
+  }
+
+  .talk-links a {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .recognition-grid {
+    display: block;
+  }
+
+  .recognition-grid > article,
+  .recognition-grid > article + article {
+    padding: 26px 0;
+    border-left: 0;
+  }
+
+  .recognition-grid > article + article {
+    margin-top: 28px;
+  }
+
+  .recognition-type {
+    margin-bottom: 22px;
+  }
+
+  .service-panel ul {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    padding: 92px 22px;
+  }
+
+  .contact h2 {
+    font-size: clamp(40px, 12vw, 58px);
+  }
+
+  .contact-links {
+    margin-top: 48px;
+  }
+
+  .contact-orbit {
+    right: -360px;
+    opacity: 0.65;
+  }
+
+  footer {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:where(a,summary):focus-visible{outline:2px solid #2f716b;outline-offset:4px}
+.header-tools{display:flex;align-items:center;gap:clamp(12px,2vw,22px)}
+.lang-link{color:var(--teal-dark);border:1px solid var(--line-strong);white-space:nowrap;font-size:.9rem;padding:.36rem .58rem;border-radius:4px}
+.lang-link:hover,.hero-mirror:hover{text-decoration:underline;text-underline-offset:.18em}
+.hero-mirror{font-size:.9rem;color:var(--teal-dark);font-weight:600;align-self:center}
+:lang(en) .hero h1{font-size:clamp(2.75rem,6.3vw,6.3rem);max-width:12em}
+:lang(zh-CN) .hero h1{font-size:clamp(3rem,6.2vw,6rem)}
+:lang(en) .identity-cn{letter-spacing:0}
+.paper-pdf{display:inline-block}
+@media(max-width:900px){
+ :lang(en) .hero h1{font-size:clamp(2.45rem,9vw,4.5rem)}
+ :lang(zh-CN) .hero h1{font-size:clamp(2rem,10.4vw,4.4rem)}
+ .hero-mirror{align-self:flex-start}
+}
 </style>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
- <div class="wrap">
-  <a class="brand" href="#top">Bin Deng</a>
-  <nav class="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Papers</a><a href="#experience">Experience</a><a href="#talks">Talks</a><a href="#contact">Contact</a></nav>
-  <a class="language" href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
- </div>
-</header>
-<main id="main">
- <div class="hero"><div class="wrap">
-  <div>
-   <p class="kicker">Geometric analysis · Nonlinear PDE</p>
-   <h1>Bin Deng<span class="hero-alt" lang="zh-CN">邓斌</span></h1>
-   <p class="affiliation">School of Mathematics and Statistics, Wuhan University</p>
-   <p class="intro">I work on nonlinear partial differential equations and geometric analysis, with a focus on quantitative stability, harmonic maps, and blow-up in curvature equations.</p>
-   <div class="actions">
-    <a class="button" href="#publications">Selected papers</a>
-    <a class="button outline" href="cv_bd_public.pdf">Chinese CV (PDF)</a>
-    <a class="button outline" href="https://bindeng-math.com">Mainland China site</a>
-   </div>
+<body>
+<main>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="identity" href="#top" aria-label="Back to top">
+      <span class="identity-cn" lang="en">Bin Deng</span>
+      <span class="identity-en" lang="zh-CN">邓斌</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Papers</a><a href="#experience">Experience</a><a href="#talks">Talks</a><a href="#recognition">Honors</a><a href="#service">Service</a><a href="#contact">Contact</a></nav>
+    <div class="header-tools">
+      <details class="mobile-nav"><summary>Menu</summary><div><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Papers</a><a href="#experience">Experience</a><a href="#talks">Talks</a><a href="#recognition">Honors</a><a href="#service">Service</a><a href="#contact">Contact</a></div></details>
+      <a class="lang-link" href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    </div>
+  </header>
+  <section class="hero" id="top">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span>Geometric Analysis</span><span class="eyebrow-line"></span><span>Partial Differential Equations</span></p>
+      <h1>Finding geometric structure in equations.</h1>
+      <p class="hero-lead">I am Bin Deng. I work on nonlinear PDEs and geometric analysis, with an emphasis on quantitative stability in critical equations and geometric variational problems, harmonic and half-harmonic maps, and regularity and blow-up in curvature and nonlocal equations.</p>
+      <p class="hero-affiliation">School of Mathematics and Statistics, Wuhan University · Postdoctoral researcher</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#publications">View research papers <span aria-hidden="true">↓</span></a>
+        <a href="./cv_bd_public.pdf" class="button button-secondary" target="_blank" rel="noopener noreferrer">Chinese CV (PDF) <span aria-hidden="true">↗</span></a>
+        <a href="https://bindeng-math.com/" class="hero-mirror">Mainland China site</a>
+      </div>
+      <div class="hero-tags" aria-label="Research keywords"><span>Quantitative stability</span><span>Harmonic maps</span><span>Conformal geometry</span></div>
+    </div>
+  </section>
+  <div id="content">
+    <section class="section about" id="about"><div class="section-index" aria-hidden="true">01</div><div class="section-heading"><p class="kicker">About</p><h2>About me</h2></div>
+      <div class="about-copy"><p class=large-copy>My research centers on quantitative stability in critical equations and geometric variational problems, and on how topology, curvature, and energy concentration shape their solutions.</p><p>With collaborators, I established sharp quantitative estimates for Struwe’s decomposition (Duke Mathematical Journal) and studied stability of harmonic and half-harmonic maps, including the role of topological degree. Other published work concerns gradient estimates for curvature equations with contact-angle boundary conditions, and monotonicity and blow-up for the nonlinear half-Laplacian heat equation.</p><p>My current work includes blow-up and Green function asymptotics for the σ₂-Yamabe problem, sharp bounds and rigidity for the Nitsche problem, and minimality and rigidity of vortices in constraint maps.</p><p>I have been a postdoctoral researcher at Wuhan University since December 2021. I visited IMJ-PRG at Université Paris Cité from March 2024 to February 2026 and have been visiting LAMA at Université Paris-Est Créteil since March 2026, both through Wuhan University. I held a concurrent postdoctoral appointment at Université de Toulouse from March 2024 to March 2026 and received my PhD from the University of Science and Technology of China.</p></div>
+      <dl class="about-facts">
+        <div><dt>Research fields</dt><dd>Nonlinear PDEs and geometric analysis</dd></div>
+        <div><dt>ORCID</dt><dd><a href="https://orcid.org/0000-0001-5568-7813" target="_blank" rel="noopener noreferrer">0000-0001-5568-7813 <span aria-hidden="true">↗</span></a></dd></div>
+        <div><dt>MR Author ID</dt><dd>1423573</dd></div>
+      </dl>
+    </section>
+    <section class="section research" id="research"><div class="section-index" aria-hidden="true">02</div><div class="section-heading"><p class="kicker">Research</p><h2>Research themes</h2></div>
+      <div class="research-grid"><article class="research-card"><div class="card-meta"><span>01</span><span class="notation">dist(u, 𝒯) ≤ Cω(δ(u))</span></div><h3>Quantitative stability in critical problems</h3><p>Starting from sharp quantitative estimates for Struwe’s decomposition, I study bubble interactions in critical PDEs and optimal error bounds in critical variational problems.</p></article><article class="research-card"><div class="card-meta"><span>02</span><span class="notation">u : Ω → 𝒩</span></div><h3>Harmonic maps and geometric variational problems</h3><p>I study nondegeneracy, stability, and the role of topological degree in harmonic and half-harmonic maps, as well as rigidity in the Nitsche problem and minimality of vortices in constraint maps.</p></article><article class="research-card"><div class="card-meta"><span>03</span><span class="notation">σ₂(Aᵤ) = const.</span></div><h3>Conformal geometry and fully nonlinear curvature equations</h3><p>My work addresses blow-up and Green function asymptotics for the σ₂-Yamabe problem, as well as regularity for curvature equations under prescribed contact-angle boundary conditions.</p></article><article class="research-card"><div class="card-meta"><span>04</span><span class="notation">(−Δ)¹ᐟ²u</span></div><h3>Nonlocal equations and singularities</h3><p>I study monotonicity formulas, Liouville theorems, and blow-up in the nonlinear half-Laplacian heat equation, with a broader interest in the formation and classification of singularities in geometric PDEs.</p></article></div>
+    </section>
+    <section class="section publications" id="publications"><div class="section-index" aria-hidden="true">03</div><div class="section-heading publications-heading"><div><p class="kicker">Publications</p><h2>Papers and preprints</h2></div><p>Newest first · Published PDFs for five selected papers</p></div>
+      <article class="preprint-card">
+        <p class="preprint-label">Featured preprint · 2026</p>
+        <h3 lang="en">The Higher-Dimensional Nitsche Conjecture: Sharp Bounds and Rigidity</h3>
+        <p lang="en">Bin Deng, Jiahuan Li, Yilu Liu, Xi-Nan Ma</p>
+        <a href="https://arxiv.org/abs/2608.27303" target="_blank" rel="noopener noreferrer">arXiv:2608.27303 <span aria-hidden="true">↗</span></a>
+      </article>
+      <ol class="publication-list"><li><div class="paper-number">01</div><div class="paper-year">2026</div><div class="paper-copy"><h3 lang="en">Global Minimality and Rigidity of the Constraint Map Vortex</h3><p class="paper-authors" lang="en">Bin Deng, Jiahuan Li, Yilu Liu, Xi-Nan Ma</p><p class="paper-journal">arXiv:2608.24805 · Preprint</p></div><div class="paper-link"><a href="https://arxiv.org/abs/2608.24805" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">02</div><div class="paper-year">2026</div><div class="paper-copy"><h3 lang="en">Green function asymptotics for the σ₂-Yamabe problem</h3><p class="paper-authors" lang="en">Bin Deng, Han Lu</p><p class="paper-journal">arXiv:2608.17403 · Preprint</p></div><div class="paper-link"><a href="https://arxiv.org/abs/2608.17403" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">03</div><div class="paper-year">2026</div><div class="paper-copy"><h3 lang="en">Blow-up phenomena for the σ₂-Yamabe equation</h3><p class="paper-authors" lang="en">Bin Deng, Han Lu, Juncheng Wei</p><p class="paper-journal">arXiv:2607.11067 · Preprint</p></div><div class="paper-link"><a href="https://arxiv.org/abs/2607.11067" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">04</div><div class="paper-year">2026</div><div class="paper-copy"><h3 lang="en">The conformal limit for bimerons in easy-plane chiral magnets</h3><p class="paper-authors" lang="en">Bin Deng, Radu Ignat, Xavier Lamy</p><p class="paper-journal">SIAM Journal on Mathematical Analysis · Accepted</p></div><div class="paper-link"><a href="https://arxiv.org/abs/2506.11955" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">05</div><div class="paper-year">2025</div><div class="paper-copy"><h3 lang="en">Sharp quantitative estimates of Struwe’s decomposition</h3><p class="paper-authors" lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p class="paper-journal">Duke Mathematical Journal 174(1), 159–228</p><a href="./papers/deng-sun-wei-2025-struwe-decomposition.pdf" class="paper-pdf" aria-label="Sharp quantitative estimates of Struwe’s decomposition: Published PDF" target="_blank" rel="noopener noreferrer">Published PDF <span aria-hidden="true">↗</span></a></div><div class="paper-link"><a href="https://doi.org/10.1215/00127094-2024-0026" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">06</div><div class="paper-year">2024</div><div class="paper-copy"><h3 lang="en">Quantitative stability of harmonic maps from R² to S² with a higher degree</h3><p class="paper-authors" lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p class="paper-journal">Calculus of Variations and Partial Differential Equations 63, 101</p><a href="./papers/deng-sun-wei-2024-harmonic-maps-higher-degree.pdf" class="paper-pdf" aria-label="Quantitative stability of harmonic maps from R² to S² with a higher degree: Published PDF" target="_blank" rel="noopener noreferrer">Published PDF <span aria-hidden="true">↗</span></a></div><div class="paper-link"><a href="https://doi.org/10.1007/s00526-024-02712-w" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">07</div><div class="paper-year">2023</div><div class="paper-copy"><h3 lang="en">Non-degeneracy and quantitative stability of half-harmonic maps from R to S</h3><p class="paper-authors" lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p class="paper-journal">Advances in Mathematics 420, 108979</p><a href="./papers/deng-sun-wei-2023-half-harmonic-maps.pdf" class="paper-pdf" aria-label="Non-degeneracy and quantitative stability of half-harmonic maps from R to S: Published PDF" target="_blank" rel="noopener noreferrer">Published PDF <span aria-hidden="true">↗</span></a></div><div class="paper-link"><a href="https://doi.org/10.1016/j.aim.2023.108979" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">08</div><div class="paper-year">2023</div><div class="paper-copy"><h3 lang="en">Gradient estimates for the solutions of higher order curvature equations with prescribed contact angle</h3><p class="paper-authors" lang="en">Bin Deng, Xinan Ma</p><p class="paper-journal">Mathematics in Engineering 5(6), 1–13</p><a href="./papers/deng-ma-2023-contact-angle.pdf" class="paper-pdf" aria-label="Gradient estimates for the solutions of higher order curvature equations with prescribed contact angle: Published PDF" target="_blank" rel="noopener noreferrer">Published PDF <span aria-hidden="true">↗</span></a></div><div class="paper-link"><a href="https://doi.org/10.3934/mine.2023093" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">09</div><div class="paper-year">2021</div><div class="paper-copy"><h3 lang="en">Classification of blow-ups and monotonicity formula for half-Laplacian nonlinear heat equation</h3><p class="paper-authors" lang="en">Bin Deng, Yannick Sire, Juncheng Wei, Ke Wu</p><p class="paper-journal">Calculus of Variations and Partial Differential Equations 60, 52</p><a href="./papers/deng-sire-wei-wu-2021-half-laplacian-heat.pdf" class="paper-pdf" aria-label="Classification of blow-ups and monotonicity formula for half-Laplacian nonlinear heat equation: Published PDF" target="_blank" rel="noopener noreferrer">Published PDF <span aria-hidden="true">↗</span></a></div><div class="paper-link"><a href="https://doi.org/10.1007/s00526-021-01924-8" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li><li><div class="paper-number">10</div><div class="paper-year">2020</div><div class="paper-copy"><h3 lang="en">The Monge–Ampère equation for strictly (n−1)-convex functions with Neumann condition</h3><p class="paper-authors" lang="en">Bin Deng</p><p class="paper-journal">Journal of Mathematical Study 53(1), 66–89</p></div><div class="paper-link"><a href="https://doi.org/10.4208/jms.v53n1.20.04" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div></li></ol>
+    </section>
+    <section class="section experience" id="experience"><div class="section-index" aria-hidden="true">04</div><div class="section-heading"><p class="kicker">Experience</p><h2>Appointments and education</h2></div>
+      <div class="timeline"><article><div class="timeline-dot" aria-hidden="true"></div><time>2021.12 — present</time><h3>School of Mathematics and Statistics, Wuhan University</h3><p>Postdoctoral researcher</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2024.03 — 2026.02</time><h3>Université Paris Cité · IMJ-PRG</h3><p>Visiting scholar and dispatched postdoctoral researcher from Wuhan University</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2026.03 — present</time><h3>Université Paris-Est Créteil · LAMA</h3><p>Visiting scholar and dispatched postdoctoral researcher from Wuhan University</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2024.03 — 2026.03</time><h3>Université de Toulouse</h3><p>Concurrent postdoctoral appointment</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2019.09 — 2021.07</time><h3>The University of British Columbia</h3><p>Visiting PhD student · Host: Prof. Juncheng Wei</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2014.09 — 2021.11</time><h3>University of Science and Technology of China</h3><p>PhD in Mathematics · Advisors: Profs. Xi-Nan Ma and Juncheng Wei</p></article><article><div class="timeline-dot" aria-hidden="true"></div><time>2010.09 — 2014.06</time><h3>Harbin Institute of Technology</h3><p>BSc in Mathematics and Applied Mathematics</p></article></div>
+    </section>
+    <section class="section talks" id="talks"><div class="section-index" aria-hidden="true">05</div><div class="section-heading"><p class="kicker">Academic Talks</p><h2>Selected talks</h2></div>
+      <div class="talk-list"><article class="talk-card"><time>2026.08.24</time><div class="talk-copy"><h3 lang="en">Noncompactness for the σ₂-Yamabe Problem</h3><p class="talk-event">34th Yangtze River PDE Conference</p><p>Fudan University, Handan Campus · Joint work with Han Lu and Juncheng Wei</p></div><div class="talk-links"><a href="https://am.fudan.edu.cn/07/78/c44561a788344/page.htm" target="_blank" rel="noopener noreferrer">Event page <span aria-hidden="true">↗</span></a><a href="./fudan_PPT.pdf" target="_blank" rel="noopener noreferrer">Talk slides (PDF) <span aria-hidden="true">↗</span></a></div></article><article class="talk-card"><time>2025.11.26 · 14:30</time><div class="talk-copy"><h3 lang="en">The conformal limit for bimerons in easy-plane chiral magnets</h3><p class="talk-event">Variational Methods for Topological Patterns Arising in Physics</p><p>Istituto Nazionale di Alta Matematica (INdAM) · Rome, Italy</p></div><div class="talk-links"><a href="https://indico.math.cnrs.fr/event/15095/contributions/" target="_blank" rel="noopener noreferrer">Event page <span aria-hidden="true">↗</span></a></div></article><article class="talk-card"><time>2025.06.19</time><div class="talk-copy"><h3 lang="en">The conformal limit for bimerons in easy-plane chiral magnets</h3><p class="talk-event">New Trends in the Mathematical and Physical Aspects of Magnetism</p><p>Institut de Recherche Mathématique Avancée (IRMA), Université de Strasbourg · Strasbourg, France</p></div><div class="talk-links"><a href="https://irma.math.unistra.fr/conferences/index-2025.html" target="_blank" rel="noopener noreferrer">Event page <span aria-hidden="true">↗</span></a></div></article><article class="talk-card"><time>2023.09.16 · 11:20–11:50</time><div class="talk-copy"><h3 lang="en">Sharp Quantitative Estimates of Struwe’s Decomposition</h3><p class="talk-event">Fifth and Sixth National PDE PhD Student Forum</p><p>Tianyuan Mathematical Center in Northeast China · Jilin University</p></div><div class="talk-links"><a href="https://tianyuanmc.jlu.edu.cn/info/1009/3062.htm" target="_blank" rel="noopener noreferrer">Event page <span aria-hidden="true">↗</span></a></div></article><article class="talk-card"><time>2022.06.15</time><div class="talk-copy"><h3 lang="en">Sharp quantitative estimates for Struwe’s decomposition</h3><p class="talk-event">Geometric PDE Seminar</p><p>Academy of Mathematics and Systems Science, Chinese Academy of Sciences · Online</p></div><div class="talk-links"><a href="https://www.amss.ac.cn/mzxsbg/202206/t20220609_6459367.html" target="_blank" rel="noopener noreferrer">Event page <span aria-hidden="true">↗</span></a></div></article></div>
+    </section>
+    <section class="section recognition" id="recognition"><div class="section-index" aria-hidden="true">06</div><div class="section-heading"><p class="kicker">Recognition</p><h2>Honors and funding</h2></div>
+      <div class="recognition-grid"><article><p class="recognition-type">Honors</p><div class="recognition-item"><span>2024</span><h3>18th Zhong Jiaqing Mathematics Award</h3></div><div class="recognition-item"><span>2023</span><h3>Nomination for Outstanding PhD Thesis at the Fifth National PDE PhD Student Forum</h3></div></article>
+        <article><p class="recognition-type">Funding</p><div class="recognition-item"><span>2022–2024</span><div><h3>China Postdoctoral Science Foundation · 72nd General Program</h3><p>Existence of solutions to the singular k-Yamabe problem on the n-dimensional sphere<br>Grant 2022M722474 · RMB 80,000 · November 2022–November 2024 · Principal investigator</p></div></div><div class="recognition-item"><span>2015</span><h3>Chiang Chen Scholarship</h3></div></article></div>
+    </section>
+    <section class="section service" id="service"><div class="section-index" aria-hidden="true">07</div><div class="section-heading"><p class="kicker">Academic Service</p><h2>Academic service</h2></div>
+      <div class="service-panel"><p>I have refereed for the following journals:</p><ul><li lang="en">Journal de Mathématiques Pures et Appliquées (JMPA)</li><li lang="en">Communications in Contemporary Mathematics</li><li lang="en">Discrete and Continuous Dynamical Systems – Series A</li><li lang="en">Bulletin des Sciences Mathématiques</li><li lang="en">Taiwanese Journal of Mathematics</li><li lang="en">Journal of Mathematical Study</li><li lang="en">Journal of the University of Science and Technology of China</li></ul></div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="contact-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="kicker">Contact</p>
+      <h2>Let’s talk mathematics.</h2>
+      <p class="contact-note">Please get in touch by email to discuss research, visits, or academic events.</p>
+      <div class="contact-links">
+        <a href="mailto:dbmath@whu.edu.cn"><span>Work email</span>dbmath@whu.edu.cn</a>
+        <a href="https://orcid.org/0000-0001-5568-7813" target="_blank" rel="noopener noreferrer"><span>ORCID</span>0000-0001-5568-7813</a>
+        <a href="./cv_bd_public.pdf" target="_blank" rel="noopener noreferrer"><span>Curriculum Vitae</span>Download Chinese CV</a>
+      </div>
+    </section>
   </div>
-  <svg class="hero-art" viewBox="0 0 340 276" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-   <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#85a9a4" stroke-opacity=".18"/></pattern></defs>
-   <rect x="1" y="1" width="338" height="274" rx="10" fill="#15393e" stroke="#365c5c"/>
-   <rect x="8" y="8" width="324" height="260" rx="6" fill="url(#grid)"/>
-   <g stroke="#97d9c4" stroke-width="1.2"><path d="M172.2,143.0 L172.5,143.5 L172.8,144.0 L172.9,144.5 L173.0,145.0 L173.1,145.5 L173.0,146.0 L172.9,146.5 L172.7,147.0 L172.4,147.5 L172.1,147.9 L171.7,148.4 L171.2,148.8 L170.7,149.1 L170.1,149.4 L169.5,149.7 L168.8,150.0 L168.1,150.2 L167.4,150.3 L166.7,150.4 L166.0,150.5 L165.2,150.6 L164.5,150.6 L163.8,150.5 L163.2,150.5 L162.5,150.4 L161.9,150.3 L161.3,150.2 L160.7,150.1 L160.1,150.0 L159.6,149.9 L159.1,149.8 L158.7,149.7 L158.2,149.6 L157.8,149.5 L157.4,149.4 L157.0,149.3 L156.6,149.3 L156.2,149.3 L155.8,149.3 L155.4,149.2 L155.0,149.3 L154.6,149.3 L154.2,149.3 L153.7,149.3 L153.3,149.3 L152.8,149.3 L152.3,149.3 L151.8,149.3 L151.3,149.3 L150.8,149.3 L150.2,149.2 L149.7,149.1 L149.2,149.0 L148.7,148.9 L148.2,148.7 L147.7,148.5 L147.2,148.3 L146.8,148.0 L146.4,147.8 L146.0,147.5 L145.7,147.1 L145.4,146.8 L145.1,146.5 L144.9,146.1 L144.7,145.7 L144.6,145.3 L144.5,145.0 L144.4,144.6 L144.4,144.2 L144.4,143.8 L144.5,143.4 L144.6,143.0 L144.7,142.6 L144.8,142.2 L144.9,141.9 L145.1,141.5 L145.3,141.2 L145.5,140.8 L145.7,140.5 L145.9,140.2 L146.2,139.8 L146.4,139.5 L146.6,139.2 L146.9,138.9 L147.2,138.6 L147.5,138.3 L147.8,138.0 L148.1,137.7 L148.4,137.4 L148.7,137.2 L149.1,136.9 L149.4,136.7 L149.8,136.4 L150.2,136.2 L150.7,136.0 L151.1,135.8 L151.5,135.6 L152.0,135.5 L152.5,135.4 L153.0,135.3 L153.5,135.2 L154.0,135.1 L154.5,135.1 L155.0,135.1 L155.5,135.1 L156.0,135.2 L156.5,135.3 L157.0,135.4 L157.5,135.5 L157.9,135.6 L158.3,135.8 L158.8,136.0 L159.2,136.2 L159.5,136.3 L159.9,136.5 L160.2,136.7 L160.6,136.9 L160.9,137.1 L161.2,137.3 L161.5,137.5 L161.9,137.6 L162.2,137.8 L162.5,137.9 L162.9,138.1 L163.2,138.2 L163.6,138.4 L164.0,138.5 L164.4,138.6 L164.8,138.8 L165.3,138.9 L165.8,139.1 L166.3,139.2 L166.8,139.4 L167.3,139.6 L167.9,139.8 L168.4,140.1 L169.0,140.3 L169.5,140.6 L170.1,141.0 L170.6,141.3 L171.0,141.7 L171.5,142.1 L171.9,142.5 Z" stroke-opacity="0.83"/><path d="M189.4,141.6 L190.0,142.5 L190.5,143.5 L190.8,144.5 L191.0,145.5 L191.0,146.6 L190.9,147.6 L190.7,148.6 L190.3,149.6 L189.8,150.5 L189.1,151.4 L188.3,152.3 L187.3,153.0 L186.3,153.7 L185.1,154.4 L183.9,154.9 L182.6,155.4 L181.2,155.8 L179.8,156.1 L178.4,156.4 L177.0,156.5 L175.5,156.6 L174.1,156.6 L172.7,156.6 L171.4,156.5 L170.1,156.3 L168.8,156.1 L167.6,155.9 L166.5,155.7 L165.4,155.5 L164.4,155.2 L163.4,155.0 L162.5,154.8 L161.6,154.6 L160.8,154.4 L160.0,154.3 L159.2,154.2 L158.4,154.1 L157.7,154.0 L156.9,154.0 L156.1,154.0 L155.3,154.0 L154.5,154.0 L153.6,154.1 L152.7,154.1 L151.8,154.1 L150.9,154.2 L149.9,154.2 L148.9,154.1 L147.9,154.1 L146.9,154.0 L145.8,153.9 L144.8,153.7 L143.7,153.5 L142.7,153.2 L141.7,152.9 L140.8,152.5 L139.8,152.1 L139.0,151.6 L138.2,151.0 L137.4,150.4 L136.8,149.8 L136.2,149.2 L135.7,148.5 L135.2,147.7 L134.9,147.0 L134.6,146.2 L134.4,145.5 L134.3,144.7 L134.3,143.9 L134.3,143.1 L134.4,142.4 L134.5,141.6 L134.8,140.8 L135.0,140.1 L135.3,139.4 L135.6,138.7 L136.0,138.0 L136.4,137.3 L136.8,136.6 L137.3,136.0 L137.7,135.3 L138.2,134.7 L138.7,134.1 L139.2,133.5 L139.7,132.9 L140.3,132.3 L140.9,131.7 L141.5,131.1 L142.1,130.6 L142.8,130.0 L143.5,129.5 L144.2,129.0 L145.0,128.6 L145.8,128.1 L146.6,127.7 L147.5,127.3 L148.4,127.0 L149.3,126.7 L150.3,126.4 L151.3,126.2 L152.3,126.1 L153.3,126.0 L154.3,126.0 L155.3,126.0 L156.3,126.0 L157.3,126.1 L158.3,126.3 L159.2,126.5 L160.1,126.7 L161.0,127.0 L161.9,127.3 L162.7,127.7 L163.5,128.0 L164.2,128.4 L164.9,128.8 L165.6,129.2 L166.3,129.5 L166.9,129.9 L167.6,130.3 L168.2,130.6 L168.8,131.0 L169.5,131.3 L170.1,131.6 L170.8,131.9 L171.5,132.1 L172.2,132.4 L173.0,132.7 L173.8,133.0 L174.7,133.2 L175.6,133.5 L176.6,133.8 L177.6,134.1 L178.6,134.5 L179.7,134.9 L180.8,135.3 L181.9,135.8 L182.9,136.3 L184.0,136.9 L185.1,137.6 L186.1,138.3 L187.0,139.0 L187.9,139.8 L188.7,140.7 Z" stroke-opacity="0.79"/><path d="M206.6,140.2 L207.5,141.6 L208.1,143.1 L208.7,144.6 L208.9,146.1 L209.0,147.6 L208.9,149.2 L208.5,150.7 L207.9,152.1 L207.1,153.5 L206.1,154.9 L204.9,156.1 L203.5,157.3 L201.9,158.4 L200.2,159.3 L198.3,160.2 L196.4,160.9 L194.4,161.5 L192.3,161.9 L190.1,162.3 L188.0,162.5 L185.8,162.6 L183.7,162.6 L181.7,162.6 L179.6,162.4 L177.7,162.2 L175.8,161.9 L174.0,161.6 L172.3,161.3 L170.7,160.9 L169.2,160.6 L167.7,160.3 L166.3,159.9 L165.0,159.6 L163.8,159.4 L162.6,159.2 L161.4,159.0 L160.2,158.9 L159.1,158.8 L157.9,158.7 L156.8,158.7 L155.6,158.7 L154.3,158.8 L153.1,158.8 L151.7,158.9 L150.4,158.9 L149.0,159.0 L147.5,159.0 L146.0,159.0 L144.5,158.9 L142.9,158.8 L141.4,158.6 L139.8,158.3 L138.3,158.0 L136.7,157.6 L135.3,157.1 L133.8,156.5 L132.4,155.8 L131.2,155.1 L129.9,154.3 L128.8,153.4 L127.8,152.5 L127.0,151.5 L126.2,150.5 L125.5,149.4 L125.0,148.3 L124.6,147.1 L124.3,146.0 L124.2,144.8 L124.1,143.7 L124.2,142.5 L124.3,141.3 L124.5,140.2 L124.8,139.1 L125.2,138.0 L125.7,136.9 L126.2,135.8 L126.7,134.8 L127.3,133.8 L127.9,132.8 L128.6,131.8 L129.3,130.8 L130.0,129.9 L130.7,129.0 L131.5,128.1 L132.3,127.2 L133.1,126.3 L134.0,125.4 L134.9,124.6 L135.9,123.7 L136.9,122.9 L137.9,122.2 L139.0,121.4 L140.1,120.7 L141.3,120.0 L142.6,119.4 L143.9,118.9 L145.2,118.4 L146.6,117.9 L148.1,117.5 L149.5,117.2 L151.0,117.0 L152.5,116.9 L154.0,116.8 L155.5,116.8 L157.0,116.9 L158.5,117.1 L160.0,117.3 L161.4,117.6 L162.8,118.0 L164.1,118.4 L165.4,118.9 L166.6,119.4 L167.8,119.9 L168.9,120.5 L170.0,121.0 L171.0,121.6 L172.0,122.2 L173.0,122.7 L173.9,123.3 L174.9,123.8 L175.8,124.3 L176.8,124.8 L177.7,125.2 L178.7,125.7 L179.8,126.1 L180.9,126.5 L182.1,126.9 L183.3,127.3 L184.6,127.7 L186.0,128.1 L187.4,128.5 L188.9,129.0 L190.4,129.6 L192.0,130.2 L193.6,130.8 L195.3,131.5 L196.9,132.3 L198.5,133.2 L200.1,134.2 L201.6,135.2 L203.0,136.3 L204.3,137.6 L205.5,138.8 Z" stroke-opacity="0.75"/><path d="M223.7,138.8 L224.9,140.7 L225.8,142.6 L226.5,144.6 L226.9,146.7 L227.0,148.7 L226.8,150.7 L226.3,152.7 L225.5,154.7 L224.5,156.5 L223.1,158.3 L221.5,160.0 L219.6,161.6 L217.5,163.0 L215.2,164.2 L212.8,165.4 L210.2,166.3 L207.5,167.1 L204.7,167.7 L201.9,168.2 L199.0,168.5 L196.1,168.6 L193.3,168.7 L190.6,168.6 L187.9,168.4 L185.3,168.1 L182.8,167.7 L180.4,167.3 L178.1,166.9 L176.0,166.4 L173.9,166.0 L172.0,165.5 L170.2,165.1 L168.4,164.7 L166.8,164.3 L165.2,164.0 L163.6,163.8 L162.1,163.6 L160.5,163.5 L159.0,163.5 L157.4,163.4 L155.8,163.5 L154.2,163.5 L152.5,163.6 L150.7,163.7 L148.9,163.7 L147.0,163.8 L145.1,163.8 L143.1,163.8 L141.1,163.7 L139.0,163.5 L136.9,163.2 L134.9,162.9 L132.8,162.5 L130.8,161.9 L128.8,161.2 L126.9,160.5 L125.1,159.6 L123.3,158.6 L121.7,157.6 L120.3,156.4 L118.9,155.2 L117.7,153.8 L116.7,152.5 L115.9,151.0 L115.2,149.5 L114.6,148.0 L114.3,146.5 L114.0,144.9 L114.0,143.4 L114.0,141.9 L114.2,140.3 L114.5,138.8 L114.9,137.3 L115.4,135.8 L116.0,134.4 L116.7,133.0 L117.4,131.6 L118.2,130.2 L119.0,128.9 L119.9,127.6 L120.8,126.3 L121.8,125.1 L122.8,123.8 L123.8,122.6 L124.9,121.4 L126.0,120.3 L127.1,119.1 L128.3,118.0 L129.6,116.9 L130.9,115.8 L132.3,114.8 L133.8,113.8 L135.3,112.8 L136.9,112.0 L138.6,111.1 L140.3,110.4 L142.1,109.7 L143.9,109.1 L145.8,108.6 L147.8,108.2 L149.8,107.9 L151.8,107.7 L153.8,107.7 L155.8,107.7 L157.8,107.8 L159.8,108.0 L161.7,108.3 L163.6,108.7 L165.4,109.2 L167.2,109.8 L168.9,110.4 L170.5,111.1 L172.1,111.8 L173.6,112.5 L175.0,113.3 L176.4,114.0 L177.7,114.8 L179.0,115.5 L180.3,116.2 L181.5,116.9 L182.8,117.6 L184.1,118.2 L185.4,118.9 L186.7,119.4 L188.1,120.0 L189.6,120.5 L191.1,121.1 L192.8,121.6 L194.5,122.1 L196.3,122.7 L198.2,123.3 L200.2,123.9 L202.3,124.6 L204.4,125.4 L206.5,126.3 L208.7,127.2 L210.9,128.3 L213.0,129.5 L215.1,130.8 L217.1,132.2 L219.0,133.7 L220.8,135.3 L222.3,137.0 Z" stroke-opacity="0.71"/><path d="M240.9,137.4 L242.4,139.8 L243.5,142.2 L244.4,144.7 L244.8,147.2 L245.0,149.8 L244.7,152.3 L244.1,154.8 L243.1,157.2 L241.8,159.6 L240.1,161.8 L238.1,163.9 L235.8,165.8 L233.1,167.6 L230.3,169.2 L227.2,170.6 L224.0,171.8 L220.6,172.7 L217.1,173.5 L213.6,174.1 L210.0,174.5 L206.4,174.7 L202.9,174.7 L199.5,174.6 L196.1,174.3 L192.9,174.0 L189.8,173.5 L186.8,173.0 L183.9,172.5 L181.3,171.9 L178.7,171.3 L176.3,170.7 L174.0,170.2 L171.8,169.7 L169.8,169.3 L167.8,168.9 L165.8,168.6 L163.9,168.4 L162.0,168.3 L160.0,168.2 L158.1,168.2 L156.1,168.2 L154.0,168.3 L151.9,168.4 L149.7,168.5 L147.5,168.6 L145.1,168.6 L142.7,168.6 L140.2,168.6 L137.7,168.5 L135.1,168.2 L132.5,167.9 L129.9,167.5 L127.3,166.9 L124.8,166.3 L122.3,165.4 L119.9,164.5 L117.7,163.4 L115.5,162.2 L113.5,160.8 L111.7,159.4 L110.0,157.8 L108.5,156.2 L107.3,154.5 L106.2,152.7 L105.3,150.8 L104.6,148.9 L104.2,147.0 L103.9,145.1 L103.8,143.1 L103.9,141.2 L104.1,139.3 L104.5,137.4 L105.0,135.5 L105.7,133.7 L106.4,131.9 L107.2,130.1 L108.1,128.4 L109.1,126.7 L110.1,125.1 L111.2,123.4 L112.4,121.8 L113.6,120.3 L114.8,118.7 L116.1,117.2 L117.4,115.7 L118.8,114.2 L120.3,112.8 L121.8,111.4 L123.3,110.0 L125.0,108.7 L126.7,107.4 L128.5,106.2 L130.4,105.0 L132.4,103.9 L134.5,102.8 L136.7,101.9 L138.9,101.1 L141.2,100.3 L143.6,99.7 L146.1,99.2 L148.5,98.9 L151.0,98.6 L153.5,98.5 L156.1,98.5 L158.6,98.7 L161.0,99.0 L163.4,99.3 L165.8,99.9 L168.1,100.5 L170.3,101.2 L172.4,101.9 L174.5,102.8 L176.4,103.7 L178.3,104.6 L180.1,105.5 L181.8,106.5 L183.5,107.4 L185.1,108.3 L186.6,109.2 L188.2,110.1 L189.8,110.9 L191.3,111.7 L193.0,112.5 L194.6,113.2 L196.4,113.9 L198.2,114.6 L200.2,115.2 L202.2,115.9 L204.4,116.6 L206.6,117.3 L209.0,118.0 L211.5,118.8 L214.1,119.7 L216.7,120.7 L219.4,121.8 L222.1,123.0 L224.8,124.3 L227.5,125.8 L230.1,127.4 L232.6,129.1 L235.0,131.0 L237.2,133.0 L239.2,135.1 Z" stroke-opacity="0.67"/><path d="M258.1,136.0 L259.8,138.8 L261.2,141.7 L262.2,144.7 L262.8,147.8 L263.0,150.8 L262.7,153.8 L261.9,156.8 L260.8,159.8 L259.1,162.6 L257.1,165.2 L254.7,167.8 L251.9,170.1 L248.8,172.2 L245.3,174.1 L241.7,175.8 L237.8,177.2 L233.7,178.4 L229.6,179.3 L225.3,180.0 L221.0,180.5 L216.7,180.7 L212.5,180.7 L208.4,180.6 L204.4,180.3 L200.5,179.9 L196.7,179.3 L193.2,178.7 L189.8,178.1 L186.5,177.4 L183.5,176.7 L180.6,176.0 L177.9,175.3 L175.3,174.8 L172.8,174.2 L170.3,173.8 L168.0,173.5 L165.7,173.2 L163.4,173.0 L161.1,172.9 L158.8,172.9 L156.4,172.9 L153.9,173.0 L151.4,173.1 L148.7,173.3 L146.0,173.4 L143.2,173.4 L140.3,173.4 L137.3,173.4 L134.3,173.2 L131.2,173.0 L128.1,172.6 L125.0,172.1 L121.9,171.4 L118.8,170.6 L115.9,169.6 L113.0,168.5 L110.3,167.2 L107.7,165.7 L105.3,164.1 L103.1,162.4 L101.1,160.5 L99.3,158.5 L97.8,156.5 L96.5,154.3 L95.5,152.1 L94.7,149.8 L94.1,147.5 L93.8,145.2 L93.7,142.9 L93.7,140.6 L94.0,138.3 L94.5,136.0 L95.1,133.8 L95.9,131.6 L96.8,129.4 L97.7,127.3 L98.8,125.2 L100.0,123.2 L101.3,121.2 L102.6,119.2 L103.9,117.3 L105.4,115.4 L106.8,113.6 L108.4,111.8 L110.0,110.0 L111.6,108.2 L113.4,106.5 L115.2,104.8 L117.1,103.2 L119.1,101.6 L121.1,100.0 L123.3,98.5 L125.6,97.1 L128.0,95.8 L130.5,94.6 L133.1,93.4 L135.8,92.4 L138.5,91.6 L141.4,90.8 L144.3,90.2 L147.3,89.8 L150.3,89.5 L153.3,89.4 L156.3,89.4 L159.3,89.6 L162.3,89.9 L165.2,90.4 L168.0,91.0 L170.7,91.7 L173.4,92.5 L176.0,93.5 L178.4,94.5 L180.8,95.5 L183.0,96.6 L185.1,97.8 L187.2,98.9 L189.2,100.0 L191.1,101.1 L193.0,102.2 L194.9,103.3 L196.7,104.3 L198.6,105.2 L200.6,106.1 L202.6,107.0 L204.7,107.8 L206.9,108.6 L209.2,109.4 L211.7,110.2 L214.3,111.0 L217.0,111.9 L219.8,112.8 L222.8,113.7 L225.9,114.8 L229.1,116.0 L232.3,117.3 L235.5,118.7 L238.8,120.3 L242.0,122.0 L245.1,124.0 L248.1,126.1 L251.0,128.3 L253.6,130.7 L256.0,133.3 Z" stroke-opacity="0.64"/><path d="M275.2,134.6 L277.3,137.9 L278.9,141.3 L280.1,144.8 L280.8,148.3 L280.9,151.9 L280.6,155.4 L279.7,158.9 L278.4,162.3 L276.5,165.6 L274.1,168.7 L271.3,171.6 L268.0,174.3 L264.4,176.8 L260.4,179.0 L256.1,181.0 L251.6,182.7 L246.8,184.0 L242.0,185.1 L237.0,185.9 L232.0,186.5 L227.0,186.7 L222.1,186.8 L217.3,186.6 L212.6,186.3 L208.1,185.8 L203.7,185.1 L199.5,184.4 L195.6,183.6 L191.8,182.8 L188.3,182.0 L184.9,181.2 L181.7,180.5 L178.7,179.8 L175.7,179.2 L172.9,178.7 L170.2,178.3 L167.5,178.0 L164.8,177.8 L162.1,177.7 L159.4,177.6 L156.6,177.7 L153.8,177.8 L150.8,177.9 L147.7,178.0 L144.6,178.2 L141.3,178.2 L137.9,178.3 L134.4,178.2 L130.9,178.0 L127.3,177.7 L123.6,177.3 L120.0,176.7 L116.4,175.9 L112.9,174.9 L109.4,173.8 L106.1,172.5 L102.9,171.0 L99.9,169.3 L97.1,167.4 L94.5,165.4 L92.2,163.2 L90.1,160.9 L88.3,158.5 L86.8,156.0 L85.6,153.4 L84.7,150.7 L84.0,148.0 L83.6,145.3 L83.5,142.6 L83.6,139.9 L83.9,137.3 L84.5,134.6 L85.2,132.0 L86.1,129.4 L87.1,126.9 L88.3,124.4 L89.5,122.0 L90.9,119.6 L92.4,117.3 L93.9,115.1 L95.5,112.8 L97.2,110.6 L98.9,108.5 L100.7,106.4 L102.5,104.3 L104.5,102.2 L106.5,100.2 L108.6,98.2 L110.8,96.3 L113.1,94.4 L115.6,92.6 L118.1,90.9 L120.8,89.3 L123.5,87.7 L126.5,86.3 L129.5,85.0 L132.6,83.8 L135.9,82.8 L139.2,81.9 L142.6,81.2 L146.0,80.7 L149.5,80.4 L153.1,80.2 L156.6,80.2 L160.1,80.4 L163.5,80.8 L166.9,81.4 L170.2,82.1 L173.4,82.9 L176.5,83.9 L179.5,85.0 L182.3,86.2 L185.1,87.4 L187.7,88.7 L190.2,90.0 L192.6,91.3 L194.9,92.6 L197.1,93.9 L199.3,95.2 L201.5,96.4 L203.7,97.6 L205.9,98.7 L208.2,99.8 L210.5,100.8 L213.0,101.7 L215.6,102.7 L218.3,103.6 L221.1,104.5 L224.2,105.5 L227.3,106.5 L230.7,107.5 L234.1,108.6 L237.7,109.9 L241.4,111.2 L245.2,112.7 L249.0,114.4 L252.8,116.3 L256.5,118.3 L260.2,120.6 L263.7,123.0 L267.0,125.6 L270.0,128.5 L272.8,131.4 Z" stroke-opacity="0.60"/><path d="M292.4,133.2 L294.7,137.0 L296.6,140.8 L297.9,144.8 L298.7,148.9 L298.9,152.9 L298.5,157.0 L297.5,161.0 L296.0,164.9 L293.8,168.6 L291.1,172.2 L287.9,175.5 L284.2,178.6 L280.0,181.4 L275.5,184.0 L270.6,186.2 L265.4,188.1 L260.0,189.7 L254.4,190.9 L248.7,191.8 L243.0,192.4 L237.3,192.8 L231.7,192.8 L226.2,192.6 L220.8,192.2 L215.6,191.7 L210.7,190.9 L205.9,190.1 L201.4,189.2 L197.1,188.3 L193.0,187.4 L189.2,186.5 L185.5,185.6 L182.1,184.8 L178.7,184.2 L175.5,183.6 L172.4,183.1 L169.3,182.8 L166.3,182.5 L163.2,182.4 L160.1,182.4 L156.9,182.4 L153.6,182.5 L150.2,182.7 L146.7,182.8 L143.1,183.0 L139.4,183.1 L135.5,183.1 L131.5,183.0 L127.5,182.8 L123.4,182.5 L119.2,182.0 L115.1,181.3 L110.9,180.4 L106.9,179.3 L102.9,178.0 L99.1,176.5 L95.5,174.7 L92.1,172.8 L88.9,170.7 L85.9,168.3 L83.3,165.9 L80.9,163.2 L78.9,160.5 L77.2,157.6 L75.8,154.6 L74.7,151.6 L73.9,148.6 L73.5,145.5 L73.4,142.4 L73.5,139.3 L73.9,136.2 L74.5,133.2 L75.3,130.2 L76.3,127.3 L77.5,124.4 L78.8,121.6 L80.2,118.8 L81.8,116.1 L83.5,113.5 L85.2,110.9 L87.0,108.3 L88.9,105.8 L90.9,103.4 L93.0,100.9 L95.1,98.5 L97.3,96.2 L99.6,93.9 L102.0,91.6 L104.6,89.5 L107.2,87.3 L110.0,85.3 L112.9,83.3 L115.9,81.4 L119.1,79.6 L122.4,78.0 L125.9,76.5 L129.5,75.2 L133.2,74.0 L137.0,73.0 L140.9,72.2 L144.8,71.6 L148.8,71.2 L152.8,71.1 L156.8,71.1 L160.8,71.3 L164.8,71.8 L168.6,72.4 L172.4,73.2 L176.1,74.2 L179.6,75.3 L183.0,76.5 L186.3,77.9 L189.4,79.3 L192.4,80.7 L195.2,82.2 L198.0,83.8 L200.6,85.3 L203.2,86.7 L205.7,88.2 L208.2,89.6 L210.7,90.9 L213.2,92.2 L215.8,93.4 L218.5,94.6 L221.3,95.7 L224.2,96.7 L227.3,97.8 L230.6,98.8 L234.0,99.9 L237.7,101.0 L241.5,102.2 L245.4,103.5 L249.5,104.9 L253.8,106.5 L258.1,108.2 L262.4,110.2 L266.7,112.3 L271.0,114.6 L275.2,117.2 L279.2,120.0 L283.0,123.0 L286.5,126.2 L289.6,129.6 Z" stroke-opacity="0.56"/><path d="M309.6,131.8 L312.2,136.0 L314.3,140.4 L315.8,144.9 L316.7,149.4 L316.9,154.0 L316.5,158.5 L315.4,163.0 L313.6,167.4 L311.2,171.6 L308.1,175.6 L304.5,179.4 L300.3,182.9 L295.6,186.1 L290.5,188.9 L285.0,191.4 L279.2,193.5 L273.1,195.3 L266.8,196.7 L260.5,197.7 L254.0,198.4 L247.6,198.8 L241.3,198.9 L235.1,198.6 L229.1,198.2 L223.2,197.6 L217.6,196.8 L212.3,195.8 L207.2,194.8 L202.4,193.8 L197.8,192.7 L193.5,191.7 L189.4,190.8 L185.5,189.9 L181.7,189.1 L178.1,188.5 L174.6,187.9 L171.1,187.6 L167.7,187.3 L164.2,187.1 L160.7,187.1 L157.2,187.2 L153.5,187.3 L149.7,187.4 L145.7,187.6 L141.6,187.8 L137.4,187.9 L133.1,187.9 L128.6,187.8 L124.1,187.6 L119.4,187.2 L114.8,186.7 L110.1,185.9 L105.5,184.9 L100.9,183.6 L96.5,182.2 L92.2,180.5 L88.1,178.5 L84.2,176.3 L80.6,173.9 L77.3,171.3 L74.3,168.5 L71.7,165.6 L69.4,162.5 L67.5,159.2 L65.9,155.9 L64.7,152.5 L63.9,149.1 L63.4,145.6 L63.2,142.1 L63.3,138.6 L63.8,135.2 L64.5,131.8 L65.4,128.4 L66.5,125.1 L67.8,121.9 L69.3,118.7 L71.0,115.6 L72.7,112.6 L74.6,109.6 L76.5,106.7 L78.6,103.8 L80.7,101.0 L83.0,98.2 L85.3,95.5 L87.7,92.8 L90.1,90.2 L92.7,87.6 L95.5,85.1 L98.3,82.6 L101.3,80.2 L104.4,77.9 L107.7,75.7 L111.1,73.5 L114.7,71.6 L118.4,69.7 L122.3,68.0 L126.3,66.5 L130.5,65.2 L134.7,64.1 L139.1,63.2 L143.6,62.5 L148.1,62.1 L152.6,61.9 L157.1,61.9 L161.6,62.2 L166.0,62.7 L170.4,63.4 L174.6,64.3 L178.7,65.4 L182.7,66.7 L186.5,68.1 L190.2,69.6 L193.7,71.2 L197.1,72.8 L200.3,74.5 L203.4,76.2 L206.3,77.9 L209.2,79.6 L212.0,81.2 L214.9,82.7 L217.7,84.2 L220.5,85.7 L223.4,87.0 L226.4,88.3 L229.6,89.6 L232.9,90.8 L236.4,92.0 L240.1,93.2 L243.9,94.4 L248.0,95.6 L252.3,97.0 L256.7,98.4 L261.4,100.0 L266.1,101.8 L270.9,103.7 L275.8,105.9 L280.7,108.3 L285.5,110.9 L290.2,113.8 L294.7,116.9 L298.9,120.3 L302.9,123.9 L306.4,127.7 Z" stroke-opacity="0.52"/><path d="M326.7,130.4 L329.6,135.1 L332.0,140.0 L333.6,144.9 L334.6,150.0 L334.9,155.1 L334.4,160.1 L333.2,165.1 L331.2,169.9 L328.5,174.6 L325.1,179.1 L321.1,183.3 L316.5,187.1 L311.3,190.7 L305.6,193.8 L299.4,196.6 L293.0,199.0 L286.2,200.9 L279.3,202.5 L272.2,203.6 L265.1,204.4 L257.9,204.8 L250.9,204.9 L244.0,204.7 L237.3,204.2 L230.8,203.4 L224.6,202.6 L218.7,201.5 L213.0,200.4 L207.7,199.3 L202.6,198.1 L197.8,197.0 L193.2,195.9 L188.9,194.9 L184.7,194.1 L180.7,193.3 L176.8,192.8 L173.0,192.3 L169.1,192.0 L165.3,191.9 L161.4,191.8 L157.4,191.9 L153.3,192.0 L149.1,192.2 L144.7,192.4 L140.2,192.6 L135.5,192.7 L130.7,192.7 L125.7,192.6 L120.7,192.4 L115.5,192.0 L110.4,191.3 L105.2,190.5 L100.0,189.4 L95.0,188.0 L90.0,186.4 L85.3,184.5 L80.7,182.3 L76.4,179.9 L72.4,177.2 L68.7,174.3 L65.4,171.2 L62.5,167.9 L59.9,164.5 L57.8,160.9 L56.1,157.2 L54.7,153.4 L53.8,149.6 L53.2,145.7 L53.0,141.9 L53.2,138.0 L53.7,134.2 L54.4,130.4 L55.5,126.7 L56.7,123.0 L58.2,119.4 L59.9,115.9 L61.7,112.4 L63.6,109.1 L65.7,105.7 L67.9,102.5 L70.2,99.3 L72.5,96.2 L75.0,93.1 L77.6,90.1 L80.2,87.1 L83.0,84.2 L85.9,81.3 L88.9,78.5 L92.0,75.7 L95.3,73.1 L98.8,70.5 L102.4,68.0 L106.2,65.7 L110.2,63.5 L114.4,61.4 L118.7,59.6 L123.2,57.9 L127.8,56.4 L132.5,55.2 L137.4,54.2 L142.3,53.5 L147.3,53.0 L152.3,52.8 L157.4,52.8 L162.3,53.1 L167.3,53.7 L172.1,54.4 L176.8,55.4 L181.4,56.7 L185.8,58.0 L190.0,59.6 L194.1,61.3 L198.0,63.0 L201.8,64.9 L205.3,66.7 L208.7,68.6 L212.1,70.5 L215.3,72.4 L218.4,74.2 L221.5,75.9 L224.6,77.6 L227.8,79.2 L231.0,80.7 L234.4,82.1 L237.9,83.5 L241.6,84.8 L245.4,86.2 L249.5,87.5 L253.8,88.8 L258.3,90.2 L263.1,91.7 L268.1,93.3 L273.2,95.1 L278.4,97.0 L283.8,99.2 L289.2,101.6 L294.7,104.3 L300.0,107.2 L305.2,110.4 L310.2,113.8 L314.9,117.6 L319.3,121.6 L323.3,125.9 Z" stroke-opacity="0.48"/><path d="M343.9,129.0 L347.1,134.2 L349.7,139.5 L351.5,145.0 L352.6,150.5 L352.8,156.1 L352.3,161.7 L351.0,167.2 L348.8,172.5 L345.9,177.6 L342.1,182.5 L337.7,187.1 L332.6,191.4 L326.9,195.3 L320.6,198.8 L313.9,201.8 L306.8,204.4 L299.3,206.6 L291.7,208.3 L283.9,209.6 L276.1,210.4 L268.2,210.8 L260.5,210.9 L252.9,210.7 L245.6,210.1 L238.4,209.3 L231.6,208.4 L225.0,207.2 L218.8,206.0 L212.9,204.7 L207.3,203.4 L202.1,202.2 L197.0,201.0 L192.3,200.0 L187.7,199.0 L183.3,198.2 L179.0,197.6 L174.8,197.1 L170.6,196.8 L166.3,196.6 L162.1,196.6 L157.7,196.6 L153.2,196.8 L148.5,197.0 L143.7,197.2 L138.7,197.4 L133.6,197.5 L128.3,197.6 L122.8,197.5 L117.3,197.2 L111.6,196.7 L105.9,196.0 L100.2,195.1 L94.6,193.8 L89.0,192.3 L83.6,190.5 L78.3,188.5 L73.3,186.1 L68.6,183.4 L64.2,180.5 L60.2,177.3 L56.5,173.9 L53.3,170.3 L50.5,166.5 L48.1,162.5 L46.2,158.5 L44.7,154.3 L43.7,150.1 L43.1,145.9 L42.9,141.6 L43.1,137.4 L43.6,133.2 L44.4,129.0 L45.6,124.9 L46.9,120.9 L48.6,116.9 L50.4,113.0 L52.4,109.2 L54.5,105.5 L56.8,101.9 L59.2,98.3 L61.7,94.8 L64.3,91.4 L67.0,88.0 L69.8,84.7 L72.8,81.4 L75.8,78.2 L79.0,75.0 L82.3,71.9 L85.8,68.9 L89.4,66.0 L93.2,63.1 L97.2,60.4 L101.4,57.8 L105.8,55.4 L110.3,53.1 L115.1,51.1 L120.0,49.2 L125.1,47.6 L130.3,46.3 L135.6,45.2 L141.1,44.4 L146.6,43.8 L152.1,43.6 L157.6,43.7 L163.1,44.0 L168.5,44.6 L173.8,45.5 L179.0,46.6 L184.0,47.9 L188.9,49.4 L193.6,51.1 L198.1,53.0 L202.3,54.9 L206.4,56.9 L210.4,59.0 L214.1,61.1 L217.8,63.1 L221.3,65.2 L224.8,67.1 L228.2,69.1 L231.6,70.9 L235.1,72.6 L238.6,74.3 L242.3,75.9 L246.2,77.4 L250.2,78.9 L254.5,80.3 L259.0,81.8 L263.7,83.3 L268.7,84.8 L273.9,86.4 L279.4,88.2 L285.0,90.2 L290.8,92.3 L296.7,94.7 L302.7,97.3 L308.6,100.2 L314.5,103.5 L320.2,107.0 L325.7,110.8 L330.9,114.9 L335.7,119.4 L340.1,124.1 Z" stroke-opacity="0.44"/><path d="M361.1,127.6 L364.6,133.2 L367.3,139.1 L369.3,145.0 L370.5,151.1 L370.8,157.2 L370.2,163.2 L368.8,169.2 L366.4,175.0 L363.2,180.7 L359.2,186.0 L354.3,191.0 L348.7,195.7 L342.5,199.9 L335.7,203.7 L328.3,207.0 L320.5,209.9 L312.4,212.2 L304.1,214.1 L295.6,215.5 L287.1,216.4 L278.5,216.9 L270.1,217.0 L261.8,216.7 L253.8,216.1 L246.0,215.2 L238.6,214.2 L231.4,212.9 L224.6,211.6 L218.2,210.2 L212.1,208.8 L206.4,207.4 L200.9,206.2 L195.7,205.0 L190.7,204.0 L185.9,203.1 L181.2,202.4 L176.6,201.9 L172.0,201.5 L167.4,201.4 L162.7,201.3 L158.0,201.4 L153.0,201.5 L148.0,201.8 L142.7,202.0 L137.3,202.2 L131.7,202.3 L125.9,202.4 L119.9,202.3 L113.9,202.0 L107.7,201.5 L101.5,200.7 L95.3,199.7 L89.1,198.3 L83.0,196.7 L77.1,194.7 L71.4,192.4 L65.9,189.8 L60.8,186.9 L56.0,183.7 L51.6,180.3 L47.6,176.5 L44.1,172.6 L41.0,168.5 L38.4,164.2 L36.4,159.7 L34.8,155.2 L33.6,150.6 L33.0,146.0 L32.7,141.4 L32.9,136.7 L33.5,132.1 L34.4,127.6 L35.6,123.1 L37.2,118.7 L38.9,114.4 L40.9,110.2 L43.1,106.1 L45.4,102.0 L47.9,98.0 L50.5,94.1 L53.3,90.3 L56.1,86.6 L59.1,82.9 L62.1,79.2 L65.3,75.7 L68.7,72.1 L72.1,68.7 L75.7,65.3 L79.5,62.0 L83.5,58.8 L87.6,55.7 L92.0,52.8 L96.5,50.0 L101.3,47.3 L106.3,44.9 L111.5,42.6 L116.8,40.6 L122.4,38.8 L128.1,37.4 L133.9,36.2 L139.8,35.3 L145.8,34.7 L151.9,34.5 L157.9,34.5 L163.9,34.9 L169.8,35.5 L175.5,36.5 L181.2,37.7 L186.7,39.1 L192.0,40.8 L197.1,42.7 L202.0,44.7 L206.7,46.8 L211.1,49.0 L215.4,51.2 L219.5,53.5 L223.5,55.8 L227.3,58.0 L231.1,60.1 L234.8,62.2 L238.6,64.2 L242.4,66.1 L246.3,67.9 L250.3,69.7 L254.5,71.3 L258.9,72.9 L263.5,74.5 L268.4,76.1 L273.6,77.7 L279.0,79.4 L284.7,81.2 L290.7,83.1 L296.8,85.2 L303.1,87.6 L309.6,90.2 L316.1,93.1 L322.6,96.2 L329.0,99.7 L335.2,103.6 L341.2,107.7 L346.9,112.2 L352.2,117.1 L356.9,122.2 Z" stroke-opacity="0.40"/></g>
-   <circle cx="157" cy="143" r="2.75" fill="#d9f1c4"/>
-  </svg>
- </div></div>
- <div class="wrap">
-  <section class="section" id="research"><h2>Research</h2><div class="themes"><article class="theme"><h3>Quantitative stability</h3><p>Sharp error estimates for critical PDEs, Struwe’s decomposition, and the interactions between bubbles.</p></article><article class="theme"><h3>Harmonic maps and variational problems</h3><p>Stability and rigidity of harmonic and half-harmonic maps, the Nitsche problem, and vortices in constraint maps.</p></article><article class="theme"><h3>Conformal geometry and curvature equations</h3><p>Compactness, blow-up, and Green function asymptotics for the σ₂-Yamabe problem, and gradient estimates for curvature equations.</p></article><article class="theme"><h3>Nonlocal PDEs and singularities</h3><p>Monotonicity formulas and blow-up classification for nonlinear equations involving the half-Laplacian.</p></article></div></section>
-  <section class="section" id="publications"><h2>Papers and preprints</h2>
-   <h3 class="pub-group">Selected publications</h3><article class="paper"><span class="year">2025</span><div><h4 lang="en">Sharp quantitative estimates of Struwe’s decomposition</h4><p lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p>Duke Mathematical Journal 174(1), 159–228</p></div><a class="tag" href="https://doi.org/10.1215/00127094-2024-0026">Publisher</a></article><article class="paper"><span class="year">2024</span><div><h4 lang="en">Quantitative stability of harmonic maps from ℝ² to 𝕊² with a higher degree</h4><p lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p>Calculus of Variations and Partial Differential Equations 63, 101</p></div><a class="tag" href="https://doi.org/10.1007/s00526-024-02712-w">Publisher</a></article><article class="paper"><span class="year">2023</span><div><h4 lang="en">Non-degeneracy and quantitative stability of half-harmonic maps from ℝ to 𝕊</h4><p lang="en">Bin Deng, Liming Sun, Jun-cheng Wei</p><p>Advances in Mathematics 420, 108979</p></div><a class="tag" href="https://doi.org/10.1016/j.aim.2023.108979">Publisher</a></article><article class="paper"><span class="year">2023</span><div><h4 lang="en">Gradient estimates for the solutions of higher order curvature equations with prescribed contact angle</h4><p lang="en">Bin Deng, Xinan Ma</p><p>Mathematics in Engineering 5(6), 1–13</p></div><a class="tag" href="https://doi.org/10.3934/mine.2023093">Publisher</a></article><article class="paper"><span class="year">2021</span><div><h4 lang="en">Classification of blow-ups and monotonicity formula for half-Laplacian nonlinear heat equation</h4><p lang="en">Bin Deng, Yannick Sire, Juncheng Wei, Ke Wu</p><p>Calculus of Variations and Partial Differential Equations 60, 52</p></div><a class="tag" href="https://doi.org/10.1007/s00526-021-01924-8">Publisher</a></article>
-   <details class="more"><summary>Other published work</summary><article class="paper"><span class="year">2020</span><div><h4 lang="en">The Monge–Ampère Equation for Strictly (n−1)-Convex Functions with Neumann Condition</h4><p lang="en">Bin Deng</p><p>Journal of Mathematical Study 53(1), 66–89</p></div><a class="tag" href="https://doi.org/10.4208/jms.v53n1.20.04">Publisher</a></article></details>
-   <h3 class="pub-group">Accepted manuscript</h3><article class="paper"><span class="year">2026</span><div><h4 lang="en">The conformal limit for bimerons in easy-plane chiral magnets</h4><p lang="en">Bin Deng, Radu Ignat, Xavier Lamy</p><p>Accepted by SIAM Journal on Mathematical Analysis</p></div><a class="tag" href="https://arxiv.org/abs/2506.11955">arXiv</a></article>
-   <h3 class="pub-group">Preprints</h3><article class="paper"><span class="year">2026</span><div><h4 lang="en">The higher-dimensional Nitsche conjecture: Sharp bounds and rigidity</h4><p lang="en">Bin Deng, Jiahuan Li, Yilu Liu, Xi-Nan Ma</p><p>arXiv:2608.27303</p></div><a class="tag" href="https://arxiv.org/abs/2608.27303">arXiv</a></article><article class="paper"><span class="year">2026</span><div><h4 lang="en">Global minimality and rigidity of the constraint map vortex</h4><p lang="en">Bin Deng, Jiahuan Li, Yilu Liu, Xi-Nan Ma</p><p>arXiv:2608.24805</p></div><a class="tag" href="https://arxiv.org/abs/2608.24805">arXiv</a></article><article class="paper"><span class="year">2026</span><div><h4 lang="en">Green function asymptotics for the σ₂-Yamabe problem</h4><p lang="en">Bin Deng, Han Lu</p><p>arXiv:2608.17403</p></div><a class="tag" href="https://arxiv.org/abs/2608.17403">arXiv</a></article><article class="paper"><span class="year">2026</span><div><h4 lang="en">Blow-up phenomena for the σ₂-Yamabe equation</h4><p lang="en">Bin Deng, Han Lu, Jun-cheng Wei</p><p>arXiv:2607.11067</p></div><a class="tag" href="https://arxiv.org/abs/2607.11067">arXiv</a></article>
-  </section>
-  <section class="section" id="experience"><h2>Appointments and education</h2><ul class="timeline"><li><span class="year">2021.12 – present</span><div><div class="role">Wuhan University · School of Mathematics and Statistics</div><p>Postdoctoral researcher</p></div></li><li><span class="year">2026.03 – present</span><div><div class="role">Université Paris-Est Créteil · LAMA</div><p>Visiting scholar, dispatched by Wuhan University</p></div></li><li><span class="year">2024.03 – 2026.02</span><div><div class="role">Université Paris Cité · IMJ-PRG</div><p>Visiting scholar, dispatched by Wuhan University</p></div></li><li><span class="year">2024.03 – 2026.03</span><div><div class="role">Université de Toulouse</div><p>Concurrent postdoctoral appointment</p></div></li><li><span class="year">2019.09 – 2021.07</span><div><div class="role">University of British Columbia</div><p>Visiting doctoral student</p></div></li><li><span class="year">2014.09 – 2021.11</span><div><div class="role">University of Science and Technology of China</div><p>PhD in mathematics</p></div></li><li><span class="year">2010.09 – 2014.06</span><div><div class="role">Harbin Institute of Technology</div><p>BSc in mathematics and applied mathematics</p></div></li></ul>
-   <div class="recognition"><div class="column"><h3>Honors</h3><p>Zhong Jiaqing Mathematics Award, Chinese Mathematical Society (2024)</p></div>
-   <div class="column"><h3>Curriculum vitae</h3><p><a href="cv_bd_public.pdf">Chinese CV (PDF)</a></p></div></div>
-  </section>
-  <section class="section" id="talks"><h2>Selected talks</h2><ul class="timeline"><li><span class="year">2026.08.24</span><div><div class="talk-title" lang="en">Noncompactness for the σ₂-Yamabe Problem</div><p>34th Yangtze River PDE Conference, Fudan University · <a href="https://am.fudan.edu.cn/07/78/c44561a788344/page.htm">Event page</a></p></div></li><li><span class="year">2025.11.26</span><div><div class="talk-title" lang="en">The conformal limit for bimerons in easy-plane chiral magnets</div><p>Variational Methods for Topological Patterns Arising in Physics · INdAM, Rome · <a href="https://indico.math.cnrs.fr/event/15095/contributions/">Event page</a></p></div></li><li><span class="year">2025.06.19</span><div><div class="talk-title" lang="en">The conformal limit for bimerons in easy-plane chiral magnets</div><p>New Trends in the Mathematical and Physical Aspects of Magnetism · IRMA, Strasbourg · <a href="https://irma.math.unistra.fr/conferences/index-2025.html">Event page</a></p></div></li></ul></section>
-  <section class="section" id="contact"><h2>Contact</h2><div class="contact">
-   <a href="mailto:dbmath@whu.edu.cn">dbmath@whu.edu.cn</a>
-   <a href="https://orcid.org/0000-0001-5568-7813">ORCID 0000-0001-5568-7813</a>
-   <a href="https://bindeng-math.com">Mainland China site</a>
-  </div></section>
- </div>
+  <footer><p>© 2026 邓斌 · Bin Deng</p><a href="#top">Back to top ↑</a></footer>
 </main>
-<footer class="footer"><div class="wrap footrow"><span>© 2026 Bin Deng</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>
